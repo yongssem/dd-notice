@@ -61,6 +61,13 @@ export default function Login() {
           </p>
         )}
 
+        <details className="landing-updates mb-4 rounded-paper border border-paper-line bg-paper-bg px-3 text-sm text-ink-primary">
+          <summary className="cursor-pointer py-3 font-bold focus-visible:outline focus-visible:outline-2">업데이트 내역 · <time dateTime="2026-12-02">2026.12.02</time></summary>
+          <ul className="list-disc space-y-1 px-6 pb-3 leading-relaxed">
+            <li>첫 화면에서 최근 업데이트 날짜와 변경 내역을 확인할 수 있어요.</li>
+            <li><time dateTime="2026-11-19">2026.11.19</time> · 개인정보와 아동 보호 안내를 공개했어요.</li>
+          </ul>
+        </details>
         <form onSubmit={handleEmailSubmit} className="space-y-3">
           <div>
             <label className="block text-xs text-ink-secondary mb-1">이메일</label>
